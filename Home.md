@@ -14,4 +14,4 @@
 [Demo](https://github.com/user-attachments/assets/3a2cd28c-0814-42f3-8fb6-7d18a7e26801)
 
 - **2** order created for **2** stocks with **0** overselling = **0** stocks from **5** browser tabs. (**20+** browser tab test made 0 overselling too.)
-- [Implementation details](../docs/session_confirmation_proccess.md)
+- [Implementation details](../tree/main/docs/session_confirmation_proccess.md)
