@@ -5,12 +5,12 @@
 
 # Overselling protection
 
-## Before Overselling protection supported = without payment session confirmation
+## Before overselling protection supported = without payment session confirmation
 [Demo](https://github.com/user-attachments/assets/8893c550-c6fd-4598-831e-5c6cfa0f80f0)
 
 - **5** order created for **2** stocks with **3** overselling = **-3** stocks from **5** browser tabs.
 
-## After Overselling protection supported = with payment session confirmation
+## After overselling protection supported = with payment session confirmation
 [Demo](https://github.com/user-attachments/assets/3a2cd28c-0814-42f3-8fb6-7d18a7e26801)
 
 - **2** order created for **2** stocks with **0** overselling = **0** stocks from **5** browser tabs. (**20+** browser tab test made 0 overselling too.)
